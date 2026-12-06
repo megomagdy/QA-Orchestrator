@@ -6,7 +6,7 @@ Present findings in this order:
 ### 0. Inputs Consulted (always first)
 State which sources fed the review, so confidence is explicit:
 - Documents: [list]
-- Rendered prototype: [yes/no] · Live app: [used / unavailable / declined] · Existing code: [branch + date / unavailable] · Data store: [scope/tenant / unavailable] · Manual notes: [reconciled / none]
+- Rendered prototype: [yes/no] · Live app: [used / unavailable / declined] · Existing code: [branch + date / unavailable; when the feature is already merged, also the pre-feature baseline commit + date] · Data store: [scope/tenant / unavailable] · Manual notes: [reconciled / none]
 - **Coverage limitations:** explicitly name any ground-truth source NOT consulted and what class of finding that leaves unverified (e.g. "no live app → prototype UI detail & adjacent surfaces unverified").
 
 ### 0.1 Decisions Log
